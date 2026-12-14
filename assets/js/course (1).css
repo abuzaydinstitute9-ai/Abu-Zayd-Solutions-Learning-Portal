@@ -1,0 +1,13 @@
+.banner{background:#075B43 repeating-linear-gradient(60deg,transparent 0 28px,#B58A3A55 28px 31px);color:#fff;padding:2.5rem 1.2rem;border-radius:6px}.banner h1{color:#fff;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}.card{background:#fff;border:1px solid #d9cdb0;border-radius:8px;overflow:hidden;text-decoration:none;color:#14241e}.card .banner{height:5rem;border-radius:0;padding:0}.card div+div{padding:1rem}.card b{display:block;min-height:3.2em;color:#075B43}
+progress{width:100%;accent-color:#075B43}.lms{display:grid;grid-template-columns:16rem minmax(0,1fr);gap:1.5rem}.lms aside button{display:block;width:100%;text-align:left;background:#fff;color:#052E22!important;border:0;border-bottom:1px solid #d9cdb0;border-radius:0}.lms aside button[aria-current]{border-left:5px solid #B58A3A;font-weight:700}.lms aside small{display:block;font-weight:400}.arrows{display:flex;justify-content:space-between;margin:1rem 0}
+@media(max-width:700px){.lms{grid-template-columns:minmax(0,1fr)}}
+/* two colours only: white background, green writing */
+:root{--g:#075B43;--d:#075B43;--c:#fff;--au:#075B43}
+body,header,footer,.sub,.hero,.banner,.note,.demo,.card,.slide,.cert,details,table,fieldset,.toc,.lms aside button{background:#fff!important;color:#075B43!important}
+h1,h2,h3,a,b,small,summary,label,.toc span,.brand,#nav a,footer a,.hero h1,.banner h1{color:#075B43!important}
+.btn,button,.hero .btn,input,select{background:#fff!important;color:#075B43!important;border:2px solid #075B43}
+section,td,.card,fieldset,.toc li{border-color:#075B43}
+header{border-bottom:2px solid #075B43}footer{border-top:2px solid #075B43}.banner,.hero{border:2px solid #075B43}button:disabled{opacity:.4}
+.login{max-width:24rem;margin:2rem auto}.login input{display:block;width:100%;padding:.6rem;font:inherit}
+input{accent-color:#075B43}
