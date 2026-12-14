@@ -1,0 +1,2 @@
+// Owner settings. All values marked provisional need approval.
+window.CONFIG={whatsapp:"2349073528916",passMark:70,maxAttempts:0/*0 = unlimited*/,badges:[[90,3],[80,2],[70,1]],sessionGapMinutes:30,readingShareRequired:1};
